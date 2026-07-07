@@ -126,7 +126,7 @@ export default function Resume() {
           <h4 style={{ fontSize: 20, color: "#00b4ff", marginBottom: 12 }}>🗂️ Experience &amp; Activities</h4>
           <ul style={{ listStyle: "none", padding: 0, margin: 0, lineHeight: 1.8 }}>
             <li><strong>Treasurer</strong> — Sri Eshwar Toastmasters Club (Jan 2026 – Jun 2026)<br /><span style={{ color: "#aaa" }}>Managed club operations and finance</span></li>
-            <li style={{ marginTop: 8 }}><strong>Hackathon Finalist (Round 1)</strong> — Caterpillar Hackathon (2026)<br /><span style={{ color: "#aaa" }}>Selected in first round of competitive hackathon</span></li>
+            <li style={{ marginTop: 8 }}><strong>Hackathon Selected (Round 1)</strong> — Caterpillar Hackathon (2026)<br /><span style={{ color: "#aaa" }}>Selected in first round of competitive hackathon</span></li>
           </ul>
         </motion.div>
 
