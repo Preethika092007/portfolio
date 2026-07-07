@@ -24,7 +24,7 @@ export default function About() {
               1st-year student with hands-on project experience in ML, full-stack development, and data visualization. Always learning, always building.
             </p>
             <div className="about-badges">
-              {['Toastmasters Treasurer', 'Caterpillar Hackathon Finalist', 'Active AI/ML Builder'].map((b) => (
+              {['Toastmasters Treasurer', 'Active AI/ML Builder'].map((b) => (
                 <motion.span key={b} whileHover={{ scale: 1.06 }} className="about-badge">{b}</motion.span>
               ))}
             </div>
@@ -34,7 +34,7 @@ export default function About() {
           <motion.div initial={{ opacity: 0, x: 60 }} whileInView={{ opacity: 1, x: 0 }} viewport={{ once: true }} transition={{ duration: 0.7, ease: 'easeOut' }} className="about-right">
             {[
               { icon: <FaUniversity size={32} color="var(--accent)" />, title: 'B.Tech AI & DS', sub: 'Sri Eshwar College of Engineering', detail: '2024–2028 · CGPA: 8.4' },
-              { icon: <FaGraduationCap size={30} color="var(--accent)" />, title: 'Achievements', sub: 'Treasurer — Toastmasters Club · Caterpillar Hackathon Finalist', detail: 'Jan 2026 – Jun 2026 · 2026' },
+              { icon: <FaGraduationCap size={30} color="var(--accent)" />, title: 'Achievements', sub: 'Treasurer — Toastmasters Club ', detail: 'Jan 2026 – Jun 2026 · 2026' },
               { icon: <FaSchool size={28} color="var(--accent)" />, title: 'What I Do', sub: 'ML Dev · Full-Stack · Data Analysis · AI Integration · Dashboards', detail: 'Building real-world AI solutions' },
             ].map((c, i) => (
               <motion.div key={i} whileHover={{ scale: 1.03, boxShadow: '0 0 25px rgba(124,58,237,0.2)' }} initial={{ opacity: 0, y: 25 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }} transition={{ delay: i * 0.12, duration: 0.5 }} className="about-card">
