@@ -50,7 +50,7 @@ export default function Resume() {
           <h4 className="resume-section-title">🗂️ Experience &amp; Activities</h4>
           {[
             { role: 'Treasurer', org: 'Sri Eshwar Toastmasters Club', period: 'Jan 2026 – Jun 2026', desc: 'Managed club operations and finance.' },
-            { role: 'Hackathon Finalist (Round 1)', org: 'Caterpillar Hackathon', period: '2026', desc: 'Selected in the first round of a competitive national hackathon.' },
+            { role: 'Hackathon Selected (Round 1)', org: 'Caterpillar Hackathon', period: '2026', desc: 'Selected in the first round of a competitive national hackathon.' },
           ].map((e, i) => (
             <div key={i} className="timeline-item">
               <div className="timeline-dot" />
